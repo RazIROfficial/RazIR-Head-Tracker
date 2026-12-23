@@ -6,7 +6,7 @@ All hardware is tested before shipping, backed by a 2-year warranty, and works n
 
 - **Worldwide (Tindie):** https://www.tindie.com/products/45418/
 - **France & Europe (Vinted — 100% 5-star reviews):** https://www.vinted.fr/member/291651477-razirofficiel
-- **Contact / Support:** `razir.communication@gmail.com` or Discord
+- **Contact / Support:** `razir.communication@gmail.com` or `https://discord.gg/44jBD25T5B`
 
 ---
 
