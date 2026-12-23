@@ -91,5 +91,8 @@ Narrow-angle LEDs dim quickly when you look far left, right, or behind you. The 
 - France & Europe (Vinted): https://www.vinted.fr/member/291651477-razirofficiel
 
 Questions? Email me at `razir.communication@gmail.com` or open an Issue here.
-```eof
+
+<img width="2352" height="1664" alt="12345" src="https://github.com/user-attachments/assets/b549d753-65b5-43d5-9d2a-7db79a211e29" />
+<img width="2304" height="1728" alt="12347" src="https://github.com/user-attachments/assets/a9e302b7-76bb-45a7-a3c6-7aefd0c6761f" />
+
 
